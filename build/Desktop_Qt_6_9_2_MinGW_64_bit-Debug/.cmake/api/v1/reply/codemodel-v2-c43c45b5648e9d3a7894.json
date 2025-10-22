@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-1800af986b99bd735e44.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "FAQ",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "FAQ::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-FAQ-Debug-1e7153d27c32b164b959.json",
+					"name" : "FAQ",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "FAQ_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-FAQ_autogen-Debug-6b28c724efdd5faf9af9.json",
+					"name" : "FAQ_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "FAQ_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-FAQ_autogen_timestamp_deps-Debug-f1bd8a68309185c7621b.json",
+					"name" : "FAQ_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/work/2025/FAQ__ROBO/FAQ/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug",
+		"source" : "D:/work/2025/FAQ__ROBO/FAQ"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
